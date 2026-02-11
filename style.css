@@ -39,10 +39,6 @@ header > nav {
   padding: 10px;
 }
 
-nav > a:hover {
-  background-color: #84e1ad;
-}
-
 header > nav > a {
   padding: 20px 10px 0px 10px;
   color: white;
